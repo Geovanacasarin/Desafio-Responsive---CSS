@@ -1,0 +1,33 @@
+.caixa {
+width: 550px;
+height: 70px;
+position: relative;
+top: 0px;
+left: 0px;
+border: 0px;
+padding: 1px;
+background-color: rgb(102,58,87);
+margin: 0 auto;
+}
+
+.titulo-principal {
+font-family: Arial;
+font-size: 26px;
+text-align: center;
+color: white;
+margin: 0;
+padding-top: 20px;
+}
+
+.titulo-secundario {
+font-family: Arial;
+font-size: 18px;
+color: darkorange;
+}
+
+.paragrafo {
+font-family: Arial;
+font-size: 14px;
+text-align: justify;
+text-indent: 50px;
+}
